@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <title>My Library</title>
+</head>
+<body>
+    <header>
+        <h1>My Library</h1>
+        <button id="new-book-btn">Add New Book</button>
+    </header>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Add New Book</h2>
+            <form action="" id="book-form">
+                <input type="text" id="title" placeholder="Book Title" required="required">
+                <input type="text" id="author" placeholder="Author" required>
+                <input type="text" id="pages" placeholder="Pages" required>
+                <div class="read-radios">
+                    <label for="read-yes"> Read</label>
+                    <input type="radio" id="read-yes" name="read-check" value="read" required>
+                    <label for="read-no"> Not Read</label>
+                    <input type="radio" id="read-no" name="read-check" value="not-read">
+                    <label for="reading"> Reading</label>
+                    <input type="radio" id="reading" name="read-check" value="reading">
+                </div>
+                <button type="submit">Add Book</button>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <div id="container">
+            <!-- <div class = 'book-card'>
+                <div class="title-author">
+                    <h2 class="title">Title</h2>
+                    <p class="author">Author</p>
+                </div>
+                <div class="pages-read">
+                    <p class="pages">Pages</p>
+                    <p class="has-read">Read</p>
+                </div>
+                <p class="id">ID</p>
+            </div> -->
+        </div>
+    </main>
+    <footer>
+        <h3>&copy Jamie Fleming | 2026</h3>
+    </footer>
+</body>
+</html>
