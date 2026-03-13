@@ -133,15 +133,9 @@ header {
     padding: 1rem;
 }
 
-.title {
-}
-
 .author {
     font-style: italic;
     color: gray;
-}
-
-.pages {
 }
 
 .remove-btn {

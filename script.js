@@ -8,6 +8,10 @@ function Book(title, author, pages, read) {
     this.read = read;
 }
 
+Book.prototype.toggleRead = function() {
+    this.read = this.read === 'Read' ? 'Not Read' : 'Read';
+}
+
 function addBookToLibrary(book) {
     myLibrary.push(book);
 }
@@ -45,6 +49,15 @@ function displayToPage(library) {
         // Create a div to contain pages and read
         const pagesRead = document.createElement('div');
         pagesRead.classList.add('pages-read')
+
+        const toggleBtn = document.createElement('button');
+        toggleBtn.textContent = "Toggle Read";
+        toggleBtn.classList.add('remove-btn');
+        toggleBtn.addEventListener('click', () => {
+            book.toggleRead();
+            displayToPage(myLibrary);
+        });
+        card.appendChild(toggleBtn);
 
         // Add pages to card
         const pages = document.createElement('p');
